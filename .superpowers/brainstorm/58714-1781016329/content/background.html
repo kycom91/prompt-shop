@@ -1,0 +1,93 @@
+<h2>글래스 카드 뒤 배경</h2>
+<p class="subtitle">반투명 카드 뒤에 뭘 깔까요?</p>
+
+<div class="cards">
+
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="border-radius:10px;min-height:200px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;">
+        <!-- Dark gradient orbs -->
+        <div style="position:absolute;inset:0;background:#080808;"></div>
+        <div style="position:absolute;top:-30px;right:-20px;width:120px;height:120px;background:radial-gradient(circle,rgba(255,255,255,0.06) 0%,transparent 70%);border-radius:50%;"></div>
+        <div style="position:absolute;bottom:-20px;left:-10px;width:100px;height:100px;background:radial-gradient(circle,rgba(200,200,255,0.04) 0%,transparent 70%);border-radius:50%;"></div>
+        <div style="position:absolute;top:40%;left:30%;width:80px;height:80px;background:radial-gradient(circle,rgba(255,255,255,0.03) 0%,transparent 70%);border-radius:50%;"></div>
+
+        <!-- Glass card preview -->
+        <div style="position:relative;z-index:1;background:rgba(255,255,255,0.05);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:14px;width:75%;box-shadow:0 8px 32px rgba(0,0,0,0.4);">
+          <div style="color:#888;font-size:8px;letter-spacing:1px;">PROMPT PACK</div>
+          <div style="color:#fff;font-size:13px;font-weight:700;margin-top:3px;">Car Reel 프롬프트 팩</div>
+          <div style="color:#555;font-size:9px;">스크립트 5개 · 캡션 · 해시태그</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+            <div style="color:#fff;font-size:20px;font-weight:900;">$5</div>
+            <div style="background:rgba(255,255,255,0.9);border-radius:6px;padding:4px 10px;font-size:9px;font-weight:700;color:#000;">받기</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — 앰비언트 오브 (추상)</h3>
+      <p>흐릿한 빛 구체만. 미니멀하고 집중도 높음. 가장 트렌디한 선택.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="border-radius:10px;min-height:200px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;">
+        <!-- Car silhouette bg -->
+        <div style="position:absolute;inset:0;background:linear-gradient(180deg,#0A0A0A 0%,#111 100%);"></div>
+        <!-- Simulated car silhouette -->
+        <div style="position:absolute;bottom:0;left:0;right:0;height:70px;background:linear-gradient(180deg,transparent,rgba(255,255,255,0.02));"></div>
+        <div style="position:absolute;bottom:10px;left:50%;transform:translateX(-50%);width:110px;height:35px;background:rgba(255,255,255,0.03);border-radius:50% 50% 0 0;border:1px solid rgba(255,255,255,0.05);"></div>
+        <div style="position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:130px;height:20px;background:rgba(255,255,255,0.02);border-radius:4px;"></div>
+        <!-- Headlight glow -->
+        <div style="position:absolute;bottom:18px;left:50%;transform:translateX(-50%) translateX(-38px);width:12px;height:6px;background:rgba(255,255,255,0.15);border-radius:50%;box-shadow:0 0 10px rgba(255,255,255,0.1);"></div>
+        <div style="position:absolute;bottom:18px;left:50%;transform:translateX(-50%) translateX(28px);width:12px;height:6px;background:rgba(255,255,255,0.15);border-radius:50%;box-shadow:0 0 10px rgba(255,255,255,0.1);"></div>
+
+        <!-- Glass card -->
+        <div style="position:relative;z-index:1;background:rgba(255,255,255,0.05);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:14px;width:75%;margin-bottom:30px;box-shadow:0 8px 32px rgba(0,0,0,0.5);">
+          <div style="color:#888;font-size:8px;letter-spacing:1px;">PROMPT PACK</div>
+          <div style="color:#fff;font-size:13px;font-weight:700;margin-top:3px;">Car Reel 프롬프트 팩</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+            <div style="color:#fff;font-size:20px;font-weight:900;">$5</div>
+            <div style="background:rgba(255,255,255,0.9);border-radius:6px;padding:4px 10px;font-size:9px;font-weight:700;color:#000;">받기</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — 자동차 실루엣</h3>
+      <p>어두운 차 형태가 배경에 살짝. Davis 정체성 강조. 카드와 자연스럽게 어우러짐.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="border-radius:10px;min-height:200px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;">
+        <!-- Noise texture simulation with grid -->
+        <div style="position:absolute;inset:0;background:#0A0A0A;"></div>
+        <div style="position:absolute;inset:0;opacity:0.03;"
+          style="background-image:repeating-linear-gradient(0deg,#fff 0px,#fff 1px,transparent 1px,transparent 20px),repeating-linear-gradient(90deg,#fff 0px,#fff 1px,transparent 1px,transparent 20px);">
+        </div>
+        <!-- Subtle grid lines -->
+        <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.015) 1px,transparent 1px);background-size:24px 24px;"></div>
+        <!-- Center glow -->
+        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:150px;height:150px;background:radial-gradient(circle,rgba(255,255,255,0.04),transparent);border-radius:50%;"></div>
+
+        <!-- Glass card -->
+        <div style="position:relative;z-index:1;background:rgba(255,255,255,0.05);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:14px;width:75%;box-shadow:0 8px 32px rgba(0,0,0,0.4);">
+          <div style="color:#888;font-size:8px;letter-spacing:1px;">PROMPT PACK</div>
+          <div style="color:#fff;font-size:13px;font-weight:700;margin-top:3px;">Car Reel 프롬프트 팩</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+            <div style="color:#fff;font-size:20px;font-weight:900;">$5</div>
+            <div style="background:rgba(255,255,255,0.9);border-radius:6px;padding:4px 10px;font-size:9px;font-weight:700;color:#000;">받기</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — 서브틀 그리드</h3>
+      <p>아주 옅은 격자 패턴. 테크/AI 느낌. 노션·리니어 스타일. 카드가 더 떠보임.</p>
+    </div>
+  </div>
+
+</div>
