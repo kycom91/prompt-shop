@@ -1,5 +1,6 @@
 import CarBackground from "@/components/CarBackground";
 import HeroSection from "@/components/HeroSection";
+import GallerySection from "@/components/GallerySection";
 import ProductCard from "@/components/ProductCard";
 
 export default function Home() {
@@ -10,6 +11,7 @@ export default function Home() {
       <div className="relative z-10 flex min-h-screen flex-col items-center justify-center px-5 py-16">
         <div className="w-full max-w-sm">
           <HeroSection />
+          <GallerySection />
 
           <ProductCard
             variant="primary"
