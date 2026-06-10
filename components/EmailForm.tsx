@@ -9,6 +9,7 @@ interface EmailFormProps {
 
 export default function EmailForm({ type, ctaLabel }: EmailFormProps) {
   const [email, setEmail] = useState("");
+  const [honeypot, setHoneypot] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "done" | "error">("idle");
 
   async function handleSubmit(e: React.FormEvent) {
@@ -18,7 +19,7 @@ export default function EmailForm({ type, ctaLabel }: EmailFormProps) {
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, type }),
+        body: JSON.stringify({ email, type, honeypot }),
       });
       setStatus(res.ok ? "done" : "error");
     } catch {
@@ -45,6 +46,16 @@ export default function EmailForm({ type, ctaLabel }: EmailFormProps) {
 
   return (
     <form onSubmit={handleSubmit} className="mt-3 flex flex-col gap-2">
+      {/* 허니팟 — 사람 눈에 안 보임, 봇만 채움 */}
+      <input
+        type="text"
+        value={honeypot}
+        onChange={(e) => setHoneypot(e.target.value)}
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        style={{ position: "absolute", left: "-9999px", opacity: 0, height: 0 }}
+      />
       <input
         type="email"
         required
