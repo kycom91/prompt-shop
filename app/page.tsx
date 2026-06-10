@@ -2,9 +2,6 @@ import CarBackground from "@/components/CarBackground";
 import HeroSection from "@/components/HeroSection";
 import ProductCard from "@/components/ProductCard";
 
-const FORMSPREE_ID_5 = "FORMSPREE_5";
-const FORMSPREE_ID_37 = "FORMSPREE_37";
-
 export default function Home() {
   return (
     <main className="relative min-h-screen">
@@ -20,7 +17,7 @@ export default function Home() {
             title="Car Reel Prompt Pack"
             description="5 reel scripts · captions · hashtags"
             price="$5"
-            formId={FORMSPREE_ID_5}
+            type="prompt"
             ctaLabel="Get Early Access →"
           />
 
@@ -36,7 +33,7 @@ export default function Home() {
             title="I'll Make It For You"
             description="Send me your photo — I create the reel"
             price="$37"
-            formId={FORMSPREE_ID_37}
+            type="custom"
             ctaLabel="Request a Spot"
           />
 

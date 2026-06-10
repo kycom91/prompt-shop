@@ -6,7 +6,7 @@ interface ProductCardProps {
   title: string;
   description: string;
   price: string;
-  formId: string;
+  type: "prompt" | "custom";
   ctaLabel: string;
 }
 
@@ -16,7 +16,7 @@ export default function ProductCard({
   title,
   description,
   price,
-  formId,
+  type,
   ctaLabel,
 }: ProductCardProps) {
   const cardClass =
@@ -50,7 +50,7 @@ export default function ProductCard({
           {price}
         </div>
       </div>
-      <EmailForm formId={formId} ctaLabel={ctaLabel} />
+      <EmailForm type={type} ctaLabel={ctaLabel} />
     </div>
   );
 }

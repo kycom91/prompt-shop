@@ -3,11 +3,11 @@
 import { useState } from "react";
 
 interface EmailFormProps {
-  formId: string;
+  type: "prompt" | "custom";
   ctaLabel: string;
 }
 
-export default function EmailForm({ formId, ctaLabel }: EmailFormProps) {
+export default function EmailForm({ type, ctaLabel }: EmailFormProps) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "done" | "error">("idle");
 
@@ -15,10 +15,10 @@ export default function EmailForm({ formId, ctaLabel }: EmailFormProps) {
     e.preventDefault();
     setStatus("loading");
     try {
-      const res = await fetch(`https://formspree.io/f/${formId}`, {
+      const res = await fetch("/api/subscribe", {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ email }),
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, type }),
       });
       setStatus(res.ok ? "done" : "error");
     } catch {
