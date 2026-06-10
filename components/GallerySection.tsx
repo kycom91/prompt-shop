@@ -4,6 +4,8 @@ const CLIPS = [
   "/videos/clip3.mp4",
   "/videos/clip4.mp4",
   "/videos/clip5.mp4",
+  "/videos/clip7.mp4",
+  "/videos/clip8.mp4",
 ];
 
 export default function GallerySection() {
