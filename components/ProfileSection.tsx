@@ -1,3 +1,5 @@
+"use client";
+
 export default function ProfileSection() {
   return (
     <div className="mb-8 text-center">
