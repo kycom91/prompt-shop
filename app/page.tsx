@@ -18,7 +18,6 @@ export default function Home() {
             badge="Prompt Pack"
             title="Car Reel Prompt Pack"
             description="5 reel scripts · captions · hashtags"
-            price="$5"
             type="prompt"
             ctaLabel="Get Early Access →"
           />
@@ -34,7 +33,6 @@ export default function Home() {
             badge="Done For You"
             title="I'll Make It For You"
             description="Send me your photo — I create the reel"
-            price="$37"
             type="custom"
             ctaLabel="Request a Spot"
           />

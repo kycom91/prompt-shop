@@ -5,7 +5,7 @@ interface ProductCardProps {
   badge: string;
   title: string;
   description: string;
-  price: string;
+  price?: string;
   type: "prompt" | "custom";
   ctaLabel: string;
 }
@@ -42,13 +42,15 @@ export default function ProductCard({
           </h2>
           <p className="mt-1 text-[11px] text-white/35">{description}</p>
         </div>
-        <div
-          className={`shrink-0 font-black text-white tabular-nums ${
-            variant === "primary" ? "text-[28px]" : "text-[20px]"
-          }`}
-        >
-          {price}
-        </div>
+        {price && (
+          <div
+            className={`shrink-0 font-black text-white tabular-nums ${
+              variant === "primary" ? "text-[28px]" : "text-[20px]"
+            }`}
+          >
+            {price}
+          </div>
+        )}
       </div>
       <EmailForm type={type} ctaLabel={ctaLabel} />
     </div>
