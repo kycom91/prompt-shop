@@ -28,9 +28,18 @@ export default function EmailForm({ type, ctaLabel }: EmailFormProps) {
 
   if (status === "done") {
     return (
-      <p className="py-3 text-center text-sm text-white/60">
-        ✓ You&apos;re on the list!
-      </p>
+      <div className="py-3 text-center">
+        <p className="mb-2 text-sm font-semibold text-white/80">✓ You&apos;re on the list!</p>
+        <a
+          href="https://instagram.com/davis_cho"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block rounded-lg border border-white/10 px-4 py-2
+            text-[11px] text-white/50 transition-colors hover:text-white/80"
+        >
+          Follow @davis_cho for updates →
+        </a>
+      </div>
     );
   }
 

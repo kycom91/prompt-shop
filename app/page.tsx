@@ -1,18 +1,41 @@
 import CarBackground from "@/components/CarBackground";
 import HeroSection from "@/components/HeroSection";
+import ProfileSection from "@/components/ProfileSection";
+import ScrollHint from "@/components/ScrollHint";
 import GallerySection from "@/components/GallerySection";
 import ProductCard from "@/components/ProductCard";
 
+// 소셜 프루프 카운터 — 숫자 올라오면 여기 업데이트
+const SIGNUP_COUNT = 0;
+
 export default function Home() {
   return (
-    <main className="relative min-h-screen">
+    <main className="relative">
       <CarBackground />
 
-      <div className="relative z-10 flex min-h-screen flex-col items-center justify-center px-5 py-16">
+      <div className="relative z-10 flex flex-col items-center px-5 py-16">
         <div className="w-full max-w-sm">
+
+          {/* 1. Hero */}
           <HeroSection />
+
+          {/* 2. Profile + credibility */}
+          <ProfileSection />
+
+          {/* 3. Scroll hint */}
+          <ScrollHint />
+
+          {/* 4. Gallery */}
           <GallerySection />
 
+          {/* 5. Social proof */}
+          {SIGNUP_COUNT > 0 && (
+            <p className="mb-6 text-center text-[11px] text-white/30">
+              🔥 {SIGNUP_COUNT} creators already signed up
+            </p>
+          )}
+
+          {/* 6. Product cards */}
           <ProductCard
             variant="primary"
             badge="Prompt Pack"
@@ -47,6 +70,7 @@ export default function Home() {
               instagram.com/davis_cho
             </a>
           </p>
+
         </div>
       </div>
     </main>
