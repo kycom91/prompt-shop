@@ -1,8 +1,4 @@
 import { NextRequest, NextResponse } from "next/server";
-import { Resend } from "resend";
-
-const resend = new Resend(process.env.RESEND_API_KEY);
-const NOTIFY_EMAIL = "kycom91@gmail.com";
 
 export async function POST(req: NextRequest) {
   try {
@@ -12,22 +8,8 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Invalid email" }, { status: 400 });
     }
 
-    const subject =
-      type === "prompt"
-        ? `[Prompt Shop] New $5 signup: ${email}`
-        : `[Prompt Shop] New $37 request: ${email}`;
-
-    const html =
-      type === "prompt"
-        ? `<p><strong>${email}</strong> signed up for the <strong>$5 Car Reel Prompt Pack</strong>.</p>`
-        : `<p><strong>${email}</strong> requested the <strong>$37 Done For You</strong> service.</p>`;
-
-    await resend.emails.send({
-      from: "Prompt Shop <onboarding@resend.dev>",
-      to: NOTIFY_EMAIL,
-      subject,
-      html,
-    });
+    // 테스트용 — Vercel 로그에서 확인 가능
+    console.log(`[signup] type=${type} email=${email}`);
 
     return NextResponse.json({ ok: true });
   } catch (err) {
