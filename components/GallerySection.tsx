@@ -15,18 +15,14 @@ export default function GallerySection() {
         Made with these prompts
       </p>
 
-      {/* Horizontal scroll gallery */}
-      <div
-        className="flex gap-3 overflow-x-auto pb-2 snap-x snap-mandatory"
-        style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
-      >
+      {/* 2-column grid */}
+      <div className="grid grid-cols-2 gap-2">
         {CLIPS.map((src, i) => (
           <div
             key={i}
-            className="shrink-0 snap-center overflow-hidden rounded-2xl"
+            className="overflow-hidden rounded-2xl"
             style={{
-              width: 140,
-              height: 248,
+              aspectRatio: "9/16",
               border: "1px solid rgba(255,255,255,0.07)",
               background: "rgba(255,255,255,0.03)",
             }}
@@ -42,11 +38,6 @@ export default function GallerySection() {
           </div>
         ))}
       </div>
-
-      {/* Scroll hint */}
-      <p className="mt-2 text-center text-[9px] text-white/15">
-        swipe →
-      </p>
     </div>
   );
 }
